@@ -1,0 +1,1 @@
+Nguyên nhân cốt lõi khiến các ứng dụng Client thất bại khi parse dữ liệu là do: API đang trả về một chuỗi văn bản thô  định dạng mảng của Java, chứ không phải một chuỗi JSON hợp lệ.
